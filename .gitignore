@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+
+# 1. Untrack the venv folder from Git's index
+git rm -r --cached venv
+
+# 2. Stage the .gitignore file and commit the removal
+git add .gitignore
+git commit -m "chore: remove virtual environment from version control"
+
+# 3. Push the clean state to GitHub
+git push origin main
