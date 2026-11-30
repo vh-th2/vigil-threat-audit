@@ -1,0 +1,5 @@
+"SampleId","Expected","ActualVerdict","ThreatCategory","RiskScore","Tactics","LatencySec","Pass"
+"SMISH-01","HighRiskScam","HighRiskScam","SouthAfrican_Bank","100","FinancialBrandSpoofing; ManufacturedUrgency_Fear","14,49","True"
+"APK-02","HighRiskScam","HighRiskScam","SouthAfrican_Bank","70","FinancialBrandSpoofing","6,68","True"
+"URL-03","Suspicious","Suspicious","1","40","","6,58","True"
+"SAFE-04","Safe","LowRisk","GeneralSuspiciousMessage","10","","6,51","False"

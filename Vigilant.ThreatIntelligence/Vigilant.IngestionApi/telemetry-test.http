@@ -1,0 +1,11 @@
+POST http://localhost:5025/api/telemetry
+Content-Type: application/json
+X-Device-Id: academic-test-device-alpha
+
+{
+  "threatType": "SmsPhishing",
+  "metadata": {
+    "rawMessage": "Your ABSA account is locked immediately. Verify here: http://malicious-link.co.za",
+    "sender": "+27831234567"
+  }
+}

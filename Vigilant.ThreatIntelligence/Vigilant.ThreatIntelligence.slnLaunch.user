@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Vigilant.BackgroundProcessor\\Vigilant.BackgroundProcessor.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Vigilant.IngestionApi\\Vigilant.IngestionApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
