@@ -26,3 +26,39 @@ git commit -m "chore: remove virtual environment from version control"
 
 # 3. Push the clean state to GitHub
 git push origin main
+# Visual Studio & .NET build / publish artifacts
+**/.vs/
+**/[Bb]in/
+**/[Oo]bj/
+**/publish-worker/
+*.zip
+
+# Visual Studio & .NET build / publish artifacts
+**/.vs/
+**/[Bb]in/
+**/[Oo]bj/
+**/publish-worker/
+*.zip
+
+# Environment & Python venv
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# Visual Studio & .NET build / publish artifacts
+.vs/
+**/.vs/
+**/[Bb]in/
+**/[Oo]bj/
+**/publish-worker/
+*.zip
+
+.vs/
+**/.vs/
+**/[Bb]in/
+**/[Oo]bj/
+**/publish-worker/
+*.zip
+**/appsettings.Development.json

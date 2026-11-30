@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Vigilant.BackgroundProcessor/Vigilant.BackgroundProcessor.csproj" Id="2a9127eb-92ba-4dcd-841c-ce3778bb6159" />
+  <Project Path="Vigilant.IngestionApi/Vigilant.IngestionApi.csproj" />
+  <Project Path="Vigilant.Shared/Vigilant.Shared.csproj" />
+</Solution>

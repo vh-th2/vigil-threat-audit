@@ -1,0 +1,14 @@
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.BackgroundProcessor\bin\output\Vigilant.Shared.deps.json
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.BackgroundProcessor\bin\output\Vigilant.Shared.dll
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.BackgroundProcessor\bin\output\Vigilant.Shared.pdb
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\bin\Debug\net10.0\Vigilant.Shared.deps.json
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\bin\Debug\net10.0\Vigilant.Shared.dll
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\bin\Debug\net10.0\Vigilant.Shared.pdb
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\Vigilant.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\Vigilant.Shared.AssemblyInfoInputs.cache
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\Vigilant.Shared.AssemblyInfo.cs
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\Vigilant.Shared.csproj.CoreCompileInputs.cache
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\Vigilant.Shared.dll
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\refint\Vigilant.Shared.dll
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\Vigilant.Shared.pdb
+C:\Users\NodeZ\source\repos\Vigilant.ThreatIntelligence\Vigilant.Shared\obj\Debug\net10.0\ref\Vigilant.Shared.dll
